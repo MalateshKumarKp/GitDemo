@@ -1,0 +1,7 @@
+pytest
+pytest-html
+requests
+# Optional for real UI runs:
+selenium
+webdriver-manager
+allure-pytest; extra == 'allure'

@@ -1,0 +1,14 @@
+[
+  {
+    "amount": 100,
+    "expected_status": 200
+  },
+  {
+    "amount": 250,
+    "expected_status": 200
+  },
+  {
+    "amount": 500,
+    "expected_status": 200
+  }
+]
